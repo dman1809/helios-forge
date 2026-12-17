@@ -27,6 +27,9 @@
     "onboard": "bun run --filter 'tools' onboard",
     "build-blueprint": "bun run --filter '@runloop/example-blueprint' build-blueprint"
   },
+  "overrides": {
+    "vite": "^8.3.7"
+  },
   "devDependencies": {
     "husky": "^9.1.7"
   }
